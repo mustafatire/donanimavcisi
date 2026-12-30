@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798645031044",
+    "baslik": "MSI SPATIUM M452 PCIe 4.0 NVMe M.2 500GB SSD",
+    "kategori": "ssd-ram",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 6358,
+    "yeniFiyat": 5339,
+    "indirimOrani": 16,
+    "netKazanc": 1019,
+    "resim": "https://m.media-amazon.com/images/I/719b8ARCHZL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0BTPJ9VTM?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798645031044
+  },
+  {
     "id": "f-1798645005576",
     "baslik": "GOODRAM PX600 1TB SSD – PCIe Gen4, NVMe, 5000MB/s Okuma, 3200MB/s Yazma, SSDPR-PX600-1K0-80",
     "kategori": "ssd-ram",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798639380330
-  },
-  {
-    "id": "f-1798639365337",
-    "baslik": "Gillette Permatik Banyo Kullan At Erkek Tıraş Bıçağı 10 Adet 3lü paket",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 420,
-    "yeniFiyat": 357,
-    "indirimOrani": 15,
-    "netKazanc": 63,
-    "resim": "https://m.media-amazon.com/images/I/51O2i3iqFrL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0F4TV61N7?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798639365337
   }
 ]
