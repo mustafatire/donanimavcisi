@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798661649589",
+    "baslik": "Zalman CNPS20X işlemci soğutucu.",
+    "kategori": "anakart",
+    "rozet": "⚡ ANLIK DÜŞÜŞ",
+    "eskiFiyat": 1399,
+    "yeniFiyat": 1399,
+    "indirimOrani": 0,
+    "netKazanc": 0,
+    "resim": "https://m.media-amazon.com/images/I/71UE3dQpydL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0842C2914",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798661649589
+  },
+  {
     "id": "f-1798659475321",
     "baslik": "Lucea PORTUAL 4'LÜ KOBALT AVİZE 4XE27",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798640313560
-  },
-  {
-    "id": "f-1798640270556",
-    "baslik": "Avoya Meyveli Elma & Adaçayı Doğal Zengin Mineralli Gazlı İçecek 200 ml 24'lü",
-    "kategori": "cevre-birimleri",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 595,
-    "yeniFiyat": 434,
-    "indirimOrani": 27,
-    "netKazanc": 161,
-    "resim": "https://m.media-amazon.com/images/I/61ciPdek9BL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0GVFNW2PT?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798640270556
   }
 ]
