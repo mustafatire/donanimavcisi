@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798645228587",
+    "baslik": "Gillette Blue3 Slalom Kullan At Tıraş Bıçağı 5'li 3lü paket",
+    "kategori": "cevre-birimleri",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 842,
+    "yeniFiyat": 720,
+    "indirimOrani": 14,
+    "netKazanc": 122,
+    "resim": "https://m.media-amazon.com/images/I/51sYvtounuL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0F4TVPSDH?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798645228587
+  },
+  {
     "id": "f-1798645211483",
     "baslik": "Gillette Fusion Proglide Yedek Erkek Tıraş Bıçağı 8'li",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798640045198
-  },
-  {
-    "id": "f-1798639894121",
-    "baslik": "Finish Quantum 60 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 60 Kapsül)",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 536,
-    "yeniFiyat": 479,
-    "indirimOrani": 11,
-    "netKazanc": 57,
-    "resim": "https://m.media-amazon.com/images/I/71yE-maMyIL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B07YCRG4TH?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798639894121
   }
 ]
