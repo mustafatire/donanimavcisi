@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798645758980",
+    "baslik": "Bioblas Saç Dökülmesine Karşı Bitkisel Şampuan – Isırgan Tohumu Yağı & Zeytinyağı İçerikli, Dolgunlaştırıcı Etki, Kompleks B19, 360 ml",
+    "kategori": "cevre-birimleri",
+    "rozet": "🚨 DEV KAMPANYA",
+    "eskiFiyat": 210,
+    "yeniFiyat": 131,
+    "indirimOrani": 38,
+    "netKazanc": 79,
+    "resim": "https://m.media-amazon.com/images/I/71ukIHUKymL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B07L7R4S3L?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798645758980
+  },
+  {
     "id": "f-1798645724474",
     "baslik": "Sebamed Saç Dökülmesine Karşı Güçlendirici Etkili Kafein ve Ginkgo Biloba İçerikli Şampuan 400 ml",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798640204397
-  },
-  {
-    "id": "f-1798640117233",
-    "baslik": "Peros Toz Çamaşır Deterjanı Canlı Renkler 7000 G",
-    "kategori": "cevre-birimleri",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 412,
-    "yeniFiyat": 319,
-    "indirimOrani": 23,
-    "netKazanc": 93,
-    "resim": "https://m.media-amazon.com/images/I/71Cs4wxVQ9L._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0869NCXNN?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798640117233
   }
 ]
