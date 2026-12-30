@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798643326834",
+    "baslik": "150 PSI Taşınabilir Oto Lastik Şişirme Pompası, LCD Ekranlı ve LED Fenerli Hava Kompresörü, 3 m Çakmak Soketi Kablolu,Auhma",
+    "kategori": "cevre-birimleri",
+    "rozet": "🚨 DEV KAMPANYA",
+    "eskiFiyat": 1291,
+    "yeniFiyat": 999,
+    "indirimOrani": 23,
+    "netKazanc": 292,
+    "resim": "https://m.media-amazon.com/images/I/71FAgpmAGfL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0FKH9GPVY?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798643326834
+  },
+  {
     "id": "f-1798643316468",
     "baslik": "NPO WP001A-G 205W 27.000 mAh 2 USB-C Portlu Dahili USB-C Kablolu LED Ekranlı PD GaN3 Powerbank",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798638475464
-  },
-  {
-    "id": "f-1798638460436",
-    "baslik": "Logitech G PRO X Superlight 2C Kablosuz Oyuncu Mouse, Hafif, Hero 2 Sensör, 44.000 DPI, Siyah",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 6129,
-    "yeniFiyat": 5499,
-    "indirimOrani": 10,
-    "netKazanc": 630,
-    "resim": "https://m.media-amazon.com/images/I/51yIx9LUTFL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0FLFCBWTJ?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798638460490
   }
 ]
