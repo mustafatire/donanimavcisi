@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798641628115",
+    "baslik": "Aryıldız Design Çay Makinesi",
+    "kategori": "cevre-birimleri",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 4852,
+    "yeniFiyat": 4349,
+    "indirimOrani": 10,
+    "netKazanc": 503,
+    "resim": "https://m.media-amazon.com/images/I/61jE8TbCj9L._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0GW997L61?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798641628116
+  },
+  {
     "id": "f-1798641609602",
     "baslik": "Chermik Crwn Elektrikli Çay Makinesi Çelik Çaydanlık Takımı Su Isıtıcı Türk Çayı 1800W",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798637361014
-  },
-  {
-    "id": "f-1798637104980",
-    "baslik": "Sony WH-1000XM6 Kablosuz Bluetooth Kulaklık, Gürültü Önleyici, Yüksek Çözünürlüklü Ses, Maksimum Rahat, Katlanabilir Tasarım, Dayanıklı Kılıf, 30 Saat Pil, iOS ve Android, Renkli",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 19710,
-    "yeniFiyat": 17714,
-    "indirimOrani": 10,
-    "netKazanc": 1996,
-    "resim": "https://m.media-amazon.com/images/I/61ddahpESML._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0F3PQHWTZ?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798637104980
   }
 ]
