@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798643939458",
+    "baslik": "Intenso Rainbow Line 128 GB USB bellek USB 2.0 Kırmızı",
+    "kategori": "cevre-birimleri",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 587,
+    "yeniFiyat": 499,
+    "indirimOrani": 15,
+    "netKazanc": 88,
+    "resim": "https://m.media-amazon.com/images/I/81Cp1LCqVTL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B088KRDH5D?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798643939458
+  },
+  {
     "id": "f-1798643925004",
     "baslik": "KIOXIA TransMemory U301 128GB USB Bellek – USB 3.2 Gen 1, Siyah",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798638905178
-  },
-  {
-    "id": "f-1798638890180",
-    "baslik": "Pusat K3 Pro RGB Mekanik Türkçe Kablolu Oyuncu Klavyesi",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 2799,
-    "yeniFiyat": 2299,
-    "indirimOrani": 18,
-    "netKazanc": 500,
-    "resim": "https://m.media-amazon.com/images/I/7174+3GByjL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B08PFL5SLT?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798638890180
   }
 ]
