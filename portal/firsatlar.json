@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798642655511",
+    "baslik": "Unitek Zeno 20W Çift Portlu Gan Şarj Cihazı (P1128ABK01-EU)",
+    "kategori": "cevre-birimleri",
+    "rozet": "🚨 DEV KAMPANYA",
+    "eskiFiyat": 479,
+    "yeniFiyat": 329,
+    "indirimOrani": 31,
+    "netKazanc": 150,
+    "resim": "https://m.media-amazon.com/images/I/31df3Bu1ZIL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0GZ3DMHK1?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798642655511
+  },
+  {
     "id": "f-1798642644742",
     "baslik": "Belkin Connect 100-W USB-C Core GaN güç kaynağı, hızlı şarj adaptörü, USB-C ile evrensel uyum, 100 W güç çıkışı, 2,5 m kablo, oyun için, MacBook Pro, PC dizüstü bilgisayar ve Chromebook için",
     "kategori": "kasa-psu",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798637919199
-  },
-  {
-    "id": "f-1798637903438",
-    "baslik": "Stanley The Adventure To Go Termos, 0.74 L, Beyaz",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 2299,
-    "yeniFiyat": 1906,
-    "indirimOrani": 17,
-    "netKazanc": 393,
-    "resim": "https://m.media-amazon.com/images/I/51q2j-+yldL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0FL28VYCC?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798637903438
   }
 ]
