@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798642164645",
+    "baslik": "Laurastar Lift Xtra Buhar Kazanlı Ütü - 1980",
+    "kategori": "cevre-birimleri",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 60999,
+    "yeniFiyat": 49998,
+    "indirimOrani": 18,
+    "netKazanc": 11001,
+    "resim": "https://m.media-amazon.com/images/I/61o-rw1KplL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0B1QM6VC7?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798642164645
+  },
+  {
     "id": "f-1798642146592",
     "baslik": "Tefal EasyGliss Plus FV5770 2700 W Buharlı Ütü",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798637674766
-  },
-  {
-    "id": "f-1798637660021",
-    "baslik": "Samsung Galaxy Watch9 Gümüş, 44mm, Bluetooth, İncelik, Konfor, İkonik Tasarım, Kişiselleştirilmiş Uyku Deneyimi, Sağlık Koçu, 445 mAh Pil, Konuşmak için Bileğini Kaldır (Samsung Türkiye Versiyonu)",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 14974,
-    "yeniFiyat": 12821,
-    "indirimOrani": 14,
-    "netKazanc": 2153,
-    "resim": "https://m.media-amazon.com/images/I/71eTptxGNTL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0H99Y6GVL?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798637660022
   }
 ]
