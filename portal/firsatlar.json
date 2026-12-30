@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798643271225",
+    "baslik": "Belkin BoostCharge 10000 mAh 15 W Stantlı Manyetik Power Bank",
+    "kategori": "cevre-birimleri",
+    "rozet": "🚨 DEV KAMPANYA",
+    "eskiFiyat": 3119,
+    "yeniFiyat": 2420,
+    "indirimOrani": 22,
+    "netKazanc": 699,
+    "resim": "https://m.media-amazon.com/images/I/51+Va10B07L._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0GYPTCMMK?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798643271229
+  },
+  {
     "id": "f-1798643255603",
     "baslik": "Infinitylab by Harman - InstantGo Powerbank 10000 mAh, Lightning, Beyaz",
     "kategori": "cevre-birimleri",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798638387142
-  },
-  {
-    "id": "f-1798638326768",
-    "baslik": "Rampage K29 Thunder Mikrofonlu Gaming Oyuncu Kulaklık Işıklı 3.5mm Jak Girişli",
-    "kategori": "ssd-ram",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 1099,
-    "yeniFiyat": 849,
-    "indirimOrani": 23,
-    "netKazanc": 250,
-    "resim": "https://m.media-amazon.com/images/I/61NrGRkeGnL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B08QRJ54CM?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798638326768
   }
 ]
