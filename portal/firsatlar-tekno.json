@@ -1,5 +1,25 @@
 [
   {
+    "id": "f-1798642536441",
+    "baslik": "Baseus GaN5 mini Fast Charger PD 30W-Siyah",
+    "kategori": "sarj",
+    "rozet": "🚨 DEV KAMPANYA",
+    "eskiFiyat": 699,
+    "yeniFiyat": 449,
+    "indirimOrani": 36,
+    "netKazanc": 250,
+    "resim": "https://m.media-amazon.com/images/I/41OJdYkv6mL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0CBNMD19S?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798642536442,
+    "asin": "B0CBNMD19S",
+    "slug": "baseus-gan5-mini-fast-charger-pd-30w-siyah-b0cbnmd19s",
+    "kategoriAdi": "Şarj & Aksesuar",
+    "siteUrl": "https://donanimavcisi.com/firsat/baseus-gan5-mini-fast-charger-pd-30w-siyah-b0cbnmd19s/",
+    "guncel": true
+  },
+  {
     "id": "f-1798642329577",
     "baslik": "Einhell Şarjlı Vidalama TC-SD 3,6 Li 4513442",
     "kategori": "sarj",
@@ -777,26 +797,6 @@
     "slug": "lexar-jumpdrive-64gb-m400-usb3-0-130mb-s-usb-flash-bellek-b0c69vcbb1",
     "kategoriAdi": "Ekipman",
     "siteUrl": "https://donanimavcisi.com/firsat/lexar-jumpdrive-64gb-m400-usb3-0-130mb-s-usb-flash-bellek-b0c69vcbb1/",
-    "guncel": true
-  },
-  {
-    "id": "f-1798637843697",
-    "baslik": "SanDisk Ultra Flair SDCZ73-064G-G46 64 GB Flash Bellek",
-    "kategori": "cevre-birimleri",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 789,
-    "yeniFiyat": 499,
-    "indirimOrani": 37,
-    "netKazanc": 290,
-    "resim": "https://m.media-amazon.com/images/I/61DaP3ryRKL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B015CH1NAQ?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798637843697,
-    "asin": "B015CH1NAQ",
-    "slug": "sandisk-ultra-flair-sdcz73-064g-g46-64-gb-flash-bellek-b015ch1naq",
-    "kategoriAdi": "Ekipman",
-    "siteUrl": "https://donanimavcisi.com/firsat/sandisk-ultra-flair-sdcz73-064g-g46-64-gb-flash-bellek-b015ch1naq/",
     "guncel": true
   }
 ]
