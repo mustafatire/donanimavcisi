@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798644852867",
+    "baslik": "MSI 27\" MAG 274QPF X32, Gaming Monitör, WQHD, 16:9 Flat, Rapid IPS, 320Hz, 0.5ms (GtG, Min.), Adaptive-Sync, Pivot",
+    "kategori": "monitor",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 15749,
+    "yeniFiyat": 13159,
+    "indirimOrani": 16,
+    "netKazanc": 2590,
+    "resim": "https://m.media-amazon.com/images/I/8161Ua2EXFL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0GY8PCPDC?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798644852867
+  },
+  {
     "id": "f-1798644837722",
     "baslik": "Samsung Odyssey G7, 37'' 4K VA 165 Hz 1 ms 1000R Kavisli Oyuncu Monitörü, LS37FG750EUXUF",
     "kategori": "monitor",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798639151608
-  },
-  {
-    "id": "f-1798639136608",
-    "baslik": "MSI 24.5\" MAG 255PXF, Gaming Monitör, FHD, 16:9, Flat, Rapid IPS, 300Hz, 0.5ms (GTG) Freesync Premium, Pivot",
-    "kategori": "monitor",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 9033,
-    "yeniFiyat": 7599,
-    "indirimOrani": 16,
-    "netKazanc": 1434,
-    "resim": "https://m.media-amazon.com/images/I/61yMK8XXHGL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B0DQHXLN6K?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798639136608
   }
 ]
