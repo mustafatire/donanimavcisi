@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798645049544",
+    "baslik": "Lexar Disque SSD NM610 Pro 500Go - NVMe M.2 Tip 2280",
+    "kategori": "ssd-ram",
+    "rozet": "🔥 SICAK FIRSAT",
+    "eskiFiyat": 5286,
+    "yeniFiyat": 4459,
+    "indirimOrani": 16,
+    "netKazanc": 827,
+    "resim": "https://m.media-amazon.com/images/I/511KIlUEKWL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0BHDRZVGH?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798645049545
+  },
+  {
     "id": "f-1798645031044",
     "baslik": "MSI SPATIUM M452 PCIe 4.0 NVMe M.2 500GB SSD",
     "kategori": "ssd-ram",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798639855517
-  },
-  {
-    "id": "f-1798639380330",
-    "baslik": "Wilkinson Sword Platinium Çift Taraflı Yaprak Jilet, Double Edge 20X5",
-    "kategori": "cevre-birimleri",
-    "rozet": "🔥 SICAK FIRSAT",
-    "eskiFiyat": 1229,
-    "yeniFiyat": 1074,
-    "indirimOrani": 13,
-    "netKazanc": 155,
-    "resim": "https://m.media-amazon.com/images/I/814hpyVmrPL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B003RXP1UQ?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798639380330
   }
 ]
