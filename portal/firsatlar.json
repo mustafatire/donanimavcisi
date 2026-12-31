@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798722845654",
+    "baslik": "HyperX Cloud Stinger 3 Oyuncu Kulaklığı",
+    "kategori": "cevre-birimleri",
+    "rozet": "⚡ ANLIK DÜŞÜŞ",
+    "eskiFiyat": 2402.52,
+    "yeniFiyat": 2402.52,
+    "indirimOrani": 0,
+    "netKazanc": 0,
+    "resim": "https://m.media-amazon.com/images/I/71KfK9jGdEL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0GYV6RJ8Q?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798722845655
+  },
+  {
     "id": "f-1798708558042",
     "baslik": "Lenovo E16 21SR006RTX017 Ultra7 255H 16GB 1TBSSD 16\" WUXGA W11P Dizüstü Bilgisayar",
     "kategori": "ekran-karti",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798640482497
-  },
-  {
-    "id": "f-1798640352049",
-    "baslik": "Freşa İnişdibi Limonlu Madensuyu 24'lü Paket (200 ml x 24 Adet)",
-    "kategori": "cevre-birimleri",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 695,
-    "yeniFiyat": 535,
-    "indirimOrani": 23,
-    "netKazanc": 160,
-    "resim": "https://m.media-amazon.com/images/I/71gQuFCoqVL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B08TWVCPSB?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798640352049
   }
 ]
