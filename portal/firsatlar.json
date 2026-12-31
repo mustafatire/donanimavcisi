@@ -1,5 +1,20 @@
 [
   {
+    "id": "f-1798708558042",
+    "baslik": "Lenovo E16 21SR006RTX017 Ultra7 255H 16GB 1TBSSD 16\" WUXGA W11P Dizüstü Bilgisayar",
+    "kategori": "ekran-karti",
+    "rozet": "⚡ ANLIK DÜŞÜŞ",
+    "eskiFiyat": 87999,
+    "yeniFiyat": 87999,
+    "indirimOrani": 0,
+    "netKazanc": 0,
+    "resim": "https://m.media-amazon.com/images/I/61qFC9a9xWL._AC_SL1000_PAD,1000,1000_.jpg",
+    "link": "https://www.amazon.com.tr/dp/B0FWRS9TSG?tag=motodash-21",
+    "zaman": "Az önce",
+    "kaynak": "Amazon Türkiye",
+    "timestamp": 1798708558042
+  },
+  {
     "id": "f-1798661649589",
     "baslik": "Zalman CNPS20X işlemci soğutucu.",
     "kategori": "anakart",
@@ -1483,20 +1498,5 @@
     "zaman": "Az önce",
     "kaynak": "Amazon Türkiye",
     "timestamp": 1798640352049
-  },
-  {
-    "id": "f-1798640313559",
-    "baslik": "Freşa Extra Multivitaminli Narlı Madensuyu 24'lü (200 ml x 24 Adet)",
-    "kategori": "cevre-birimleri",
-    "rozet": "🚨 DEV KAMPANYA",
-    "eskiFiyat": 800,
-    "yeniFiyat": 590,
-    "indirimOrani": 26,
-    "netKazanc": 210,
-    "resim": "https://m.media-amazon.com/images/I/717ecpi0ygL._AC_SL1000_PAD,1000,1000_.jpg",
-    "link": "https://www.amazon.com.tr/dp/B08TWWCJSJ?tag=motodash-21",
-    "zaman": "Az önce",
-    "kaynak": "Amazon Türkiye",
-    "timestamp": 1798640313560
   }
 ]
